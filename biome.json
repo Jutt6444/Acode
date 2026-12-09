@@ -41,6 +41,7 @@
 		"includes": [
 			"**/src/**/*",
 			"**/utils/**/*.js",
+			"**/bench/**/*.js",
 			"!**/www/build/**/*",
 			"**/www/res/**/*.css",
 			"**/src/plugins/terminal/**",
