@@ -14,7 +14,8 @@
     "format": "biome format --write",
     "check": "biome check --write",
     "typecheck": "tsc --noEmit",
-    "updateAce": "node ./utils/updateAce.js"
+    "updateAce": "node ./utils/updateAce.js",
+    "bench": "vitest bench --run"
   },
   "keywords": [
     "ecosystem:cordova"
@@ -64,6 +65,7 @@
     "@babel/runtime": "^7.28.4",
     "@babel/runtime-corejs3": "^7.28.4",
     "@biomejs/biome": "2.4.11",
+    "@codspeed/vitest-plugin": "^6.1.1",
     "@rspack/cli": "^1.7.0",
     "@rspack/core": "^1.7.0",
     "@types/ace": "^0.0.52",
@@ -90,6 +92,7 @@
     "cordova-plugin-system": "file:src/plugins/system",
     "cordova-plugin-websocket": "file:src/plugins/websocket",
     "css-loader": "^7.1.2",
+    "jsdom": "^31.0.1",
     "mini-css-extract-plugin": "^2.9.4",
     "path-browserify": "^1.0.1",
     "postcss-loader": "^8.2.0",
@@ -102,6 +105,7 @@
     "terminal": "^0.1.4",
     "ts-loader": "^9.5.4",
     "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
     "vscode-languageserver-types": "^3.17.5"
   },
   "dependencies": {
