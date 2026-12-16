@@ -147,6 +147,16 @@ We use [Biome](https://biomejs.dev/) for linting and formatting:
 - Run `pnpm run check` before committing
 - Install the Biome VS Code extension for auto-formatting
 
+### Benchmarks
+
+Performance benchmarks live in `bench/` and use [Vitest bench](https://vitest.dev/guide/features.html#benchmarking) in a jsdom environment. They cover the hot paths of the editor: the CodeMirror extensions (rainbow brackets, indent guides), language mode detection, the color scan of `colorView`, and the path/URL helpers.
+
+```bash
+pnpm run bench
+```
+
+[CodSpeed](https://codspeed.io) runs them on every pull request (`.github/workflows/codspeed.yml`) and comments when a change makes them slower or faster.
+
 ### Commit Messages
 
 Use clear, descriptive messages:
